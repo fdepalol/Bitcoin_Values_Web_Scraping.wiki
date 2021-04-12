@@ -3,13 +3,18 @@ Dataset del valor del Bitcoin del 1 de gener de 2017 al 31 de desembre de 2020 o
 
 # Fitxers
 BitcoinValue.csv -> Dataset
+
 Web_Scraping.py -> Fitxer de python utilitzat per realitzar el web scraping
+
 Analysis.ipynb -> Fitxer utilitzat per realitzar gràfiques del dataset
+
 PAC2_D.A.N._F.P.pdf -> Explicacions per a l'entrega del treball
+
 README.md -> Descripció bàsica del projecte
 
 # Autors
 Ferran de Palol
+
 Diego Arguedas
 
 
