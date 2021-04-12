@@ -8,7 +8,7 @@ Web_Scraping.py -> Fitxer de python utilitzat per realitzar el web scraping
 
 Analysis.ipynb -> Fitxer utilitzat per realitzar gràfiques del dataset
 
-PAC2_D.A.N._F.P.pdf -> Explicacions per a l'entrega del treball
+PRA1_D.A.N._F.P.pdf -> Explicacions per a l'entrega del treball
 
 README.md -> Descripció bàsica del projecte
 
